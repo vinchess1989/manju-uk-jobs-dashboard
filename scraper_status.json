@@ -1,9 +1,9 @@
 {
   "pid": 46240,
   "started_at": "2026-11-29T02:23:04+02:00",
-  "heartbeat_at": "2026-11-29T03:04:15+02:00",
+  "heartbeat_at": "2026-11-29T03:08:35+02:00",
   "phase": "reviewing",
-  "detail": "Paralegal (Personal Injury & Clinical Negligence)",
-  "last_scrape_ok_at": "2026-11-29T03:03:19+02:00",
+  "detail": "Receptionist",
+  "last_scrape_ok_at": "2026-11-29T03:08:02+02:00",
   "last_error": null
 }
