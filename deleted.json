@@ -32662,5 +32662,29 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-11-27) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Project Scheduler",
+    "company": "Electus Recruitment Solutions",
+    "location": "Stevenage, England, United Kingdom",
+    "url": "https://uk.linkedin.com/jobs/view/project-scheduler-at-electus-recruitment-solutions-4495809164",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires British citizenship due to security requirements and demands specific technical scheduling experience that the candidate does not possess.",
+    "id": "7531a4e2",
+    "source": "linkedin_cam_project_coordinator",
+    "added_at": "2026-11-29T02:52:25+02:00",
+    "job_type": "full-time",
+    "work_model": "hybrid",
+    "uk_tier": "uk_hybrid",
+    "salary": "\u00a340,000.00/yr - \u00a350,000.00/yr",
+    "needs_uk_qualification": false,
+    "counts_toward_qwe": false,
+    "start_date": "N/A",
+    "posted_date": "2026-11-28",
+    "deadline": "N/A",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Requires UK citizenship / security clearance"
   }
 ]
