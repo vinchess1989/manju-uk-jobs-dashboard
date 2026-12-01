@@ -1,9 +1,9 @@
 {
   "pid": 72620,
   "started_at": "2026-12-01T02:26:26+02:00",
-  "heartbeat_at": "2026-12-01T02:50:13+02:00",
+  "heartbeat_at": "2026-12-01T02:59:16+02:00",
   "phase": "reviewing",
-  "detail": "Finance Officer",
-  "last_scrape_ok_at": "2026-12-01T02:48:47+02:00",
+  "detail": "Trainee Project Manager",
+  "last_scrape_ok_at": "2026-12-01T02:58:02+02:00",
   "last_error": null
 }
