@@ -33875,5 +33875,29 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-11-29) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Project Controller",
+    "company": "Job details",
+    "location": "Stevenage, Hertfordshire",
+    "url": "https://www.reed.co.uk/jobs/project-controller/57624923",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role explicitly requires British Citizenship, which the candidate does not hold.",
+    "id": "d711f2fc",
+    "source": "reed_cam_document_controller",
+    "added_at": "2026-12-01T02:41:47+02:00",
+    "job_type": "full-time",
+    "work_model": "hybrid",
+    "uk_tier": "unknown",
+    "salary": "\u00a338,000 - \u00a348,000 per annum",
+    "needs_uk_qualification": false,
+    "counts_toward_qwe": false,
+    "start_date": "N/A",
+    "posted_date": "2026-11-30",
+    "deadline": "N/A",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Requires UK citizenship / security clearance"
   }
 ]

@@ -1,9 +1,9 @@
 {
   "pid": 72620,
   "started_at": "2026-12-01T02:26:26+02:00",
-  "heartbeat_at": "2026-12-01T02:35:12+02:00",
+  "heartbeat_at": "2026-12-01T02:44:20+02:00",
   "phase": "reviewing",
-  "detail": "New Build Defects and After Care Officer",
-  "last_scrape_ok_at": "2026-12-01T02:34:08+02:00",
+  "detail": "Solicitor",
+  "last_scrape_ok_at": "2026-12-01T02:43:08+02:00",
   "last_error": null
 }
