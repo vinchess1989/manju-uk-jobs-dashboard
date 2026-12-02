@@ -1,9 +1,9 @@
 {
   "pid": 30568,
   "started_at": "2026-12-02T02:29:34+02:00",
-  "heartbeat_at": "2026-12-02T02:37:29+02:00",
+  "heartbeat_at": "2026-12-02T02:40:36+02:00",
   "phase": "reviewing",
-  "detail": "Marketing Assistant",
-  "last_scrape_ok_at": "2026-12-02T02:36:37+02:00",
+  "detail": "Tesco Colleague - Carlton Terrace Express",
+  "last_scrape_ok_at": "2026-12-02T02:39:24+02:00",
   "last_error": null
 }
