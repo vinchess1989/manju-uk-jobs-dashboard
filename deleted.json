@@ -35074,5 +35074,28 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-11-30) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Assistant Project Manager",
+    "company": "Mott MacDonald",
+    "location": "Croydon, England, United Kingdom",
+    "url": "https://uk.linkedin.com/jobs/view/assistant-project-manager-at-mott-macdonald-4496565127",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires a specific technical degree in Engineering, Construction, or Architecture, which the candidate does not possess.",
+    "id": "bdb739ba",
+    "source": "linkedin_cam_project_coordinator",
+    "added_at": "2026-12-02T03:09:36+02:00",
+    "job_type": "full-time",
+    "work_model": "hybrid",
+    "uk_tier": "uk_hybrid",
+    "needs_uk_qualification": false,
+    "counts_toward_qwe": false,
+    "start_date": "N/A",
+    "posted_date": "2026-12-01",
+    "deadline": "2026-08-30",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-08-30) passed by more than 2 days and unreviewed"
   }
 ]
