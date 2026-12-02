@@ -1,9 +1,9 @@
 {
   "pid": 30568,
   "started_at": "2026-12-02T02:29:34+02:00",
-  "heartbeat_at": "2026-12-02T03:27:14+02:00",
+  "heartbeat_at": "2026-12-02T03:30:23+02:00",
   "phase": "reviewing",
-  "detail": "SC cleared Databricks/AWS Data Engineer (Remote)",
-  "last_scrape_ok_at": "2026-12-02T03:25:55+02:00",
+  "detail": "Float PA in a US Law Firm - \u00a358.000",
+  "last_scrape_ok_at": "2026-12-02T03:29:18+02:00",
   "last_error": null
 }
