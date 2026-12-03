@@ -1,9 +1,9 @@
 {
   "pid": 20692,
   "started_at": "2026-12-03T02:25:56+02:00",
-  "heartbeat_at": "2026-12-03T03:05:57+02:00",
+  "heartbeat_at": "2026-12-03T03:08:34+02:00",
   "phase": "reviewing",
-  "detail": "Marketing Manager",
-  "last_scrape_ok_at": "2026-12-03T03:04:18+02:00",
+  "detail": "Project Co-Ordinator",
+  "last_scrape_ok_at": "2026-12-03T03:07:34+02:00",
   "last_error": null
 }
