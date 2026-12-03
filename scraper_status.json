@@ -1,9 +1,9 @@
 {
   "pid": 20692,
   "started_at": "2026-12-03T02:25:56+02:00",
-  "heartbeat_at": "2026-12-03T03:21:12+02:00",
+  "heartbeat_at": "2026-12-03T03:23:53+02:00",
   "phase": "reviewing",
-  "detail": "Commercial Administrator",
-  "last_scrape_ok_at": "2026-12-03T03:20:14+02:00",
+  "detail": "Dental Receptionist",
+  "last_scrape_ok_at": "2026-12-03T03:22:51+02:00",
   "last_error": null
 }
