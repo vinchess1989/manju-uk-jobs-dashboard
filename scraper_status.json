@@ -1,9 +1,9 @@
 {
   "pid": 20692,
   "started_at": "2026-12-03T02:25:56+02:00",
-  "heartbeat_at": "2026-12-03T03:10:25+02:00",
+  "heartbeat_at": "2026-12-03T03:13:49+02:00",
   "phase": "reviewing",
-  "detail": "Children Missing Education Co-Ordinator, Education Safeguarding Partnerships",
-  "last_scrape_ok_at": "2026-12-03T03:09:24+02:00",
+  "detail": "Office & People Administrator",
+  "last_scrape_ok_at": "2026-12-03T03:12:31+02:00",
   "last_error": null
 }
