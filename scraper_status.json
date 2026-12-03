@@ -1,9 +1,9 @@
 {
-  "pid": 30568,
-  "started_at": "2026-12-02T02:29:34+02:00",
-  "heartbeat_at": "2026-12-02T03:35:03+02:00",
-  "phase": "run_finished",
-  "detail": "0 lower-yield targets and 0 jobs left for the next run",
-  "last_scrape_ok_at": "2026-12-02T03:33:38+02:00",
+  "pid": 20692,
+  "started_at": "2026-12-03T02:25:56+02:00",
+  "heartbeat_at": "2026-12-03T02:33:41+02:00",
+  "phase": "reviewing",
+  "detail": "Supply Chain Administrator",
+  "last_scrape_ok_at": "2026-12-03T02:32:15+02:00",
   "last_error": null
 }
