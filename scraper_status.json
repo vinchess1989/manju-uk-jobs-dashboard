@@ -1,9 +1,9 @@
 {
   "pid": 23796,
   "started_at": "2026-12-04T02:26:15+02:00",
-  "heartbeat_at": "2026-12-04T02:52:38+02:00",
+  "heartbeat_at": "2026-12-04T03:02:04+02:00",
   "phase": "reviewing",
-  "detail": "Shop Manager",
-  "last_scrape_ok_at": "2026-12-04T02:50:23+02:00",
+  "detail": "Trainee HR Assistant",
+  "last_scrape_ok_at": "2026-12-04T03:00:54+02:00",
   "last_error": null
 }
