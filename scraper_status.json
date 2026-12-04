@@ -1,9 +1,9 @@
 {
   "pid": 23796,
   "started_at": "2026-12-04T02:26:15+02:00",
-  "heartbeat_at": "2026-12-04T03:20:50+02:00",
+  "heartbeat_at": "2026-12-04T03:25:59+02:00",
   "phase": "reviewing",
-  "detail": "Customer Contact Centre Officer",
-  "last_scrape_ok_at": "2026-12-04T03:18:53+02:00",
+  "detail": "Night Receptionist",
+  "last_scrape_ok_at": "2026-12-04T03:24:40+02:00",
   "last_error": null
 }
