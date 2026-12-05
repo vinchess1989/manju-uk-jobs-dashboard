@@ -1,9 +1,9 @@
 {
   "pid": 56432,
   "started_at": "2026-12-05T02:26:45+02:00",
-  "heartbeat_at": "2026-12-05T02:49:53+02:00",
+  "heartbeat_at": "2026-12-05T02:55:42+02:00",
   "phase": "reviewing",
-  "detail": "Real Estate Solicitor",
-  "last_scrape_ok_at": "2026-12-05T02:48:38+02:00",
+  "detail": "Mental Health Practitioner",
+  "last_scrape_ok_at": "2026-12-05T02:54:28+02:00",
   "last_error": null
 }
